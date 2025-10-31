@@ -1,0 +1,19 @@
+body{
+    background-color: blue;
+}
+a{
+    text-align: center;
+}
+.center-text{
+    text-align: center;
+    width: 100%;
+}
+.ko{
+    display: flex;
+    justify-content: center;
+    }
+ul{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
